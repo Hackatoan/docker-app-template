@@ -86,3 +86,19 @@ h6 {
   outline: 2px solid var(--text-primary, #000);
   outline-offset: 2px;
 }
+
+.not-found {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.not-found p {
+  margin: 0.5rem 0 1.5rem;
+  opacity: 0.8;
+}
+
+.not-found a {
+  text-decoration: underline;
+}
